@@ -1,5 +1,7 @@
 # Realmint MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-realmint-io-mcp-bf57a5ce/badge.svg)](https://www.tensorblock.co/mcp/servers/github-realmint-io-mcp-bf57a5ce)
+
 Agent-native access to the Realmint catalog of tokenized real-world assets (RWAs): scoring, market data, route support, price history, and a keyless **x402 buy on-ramp** — exposed as native tools over the [Model Context Protocol](https://modelcontextprotocol.io).
 
 The MCP surface is **key-safe by design**. The catalog is read-only. Two trading
